@@ -1,0 +1,9 @@
+yandexcloud
+langchain-community
+faiss-cpu
+numpy
+pandas
+scikit-learn
+tqdm
+pypdf
+python-dotenv
